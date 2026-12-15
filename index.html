@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusConnect | Student Career Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header>
+        <div class="logo">Campus<span>Connect.</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#internships">Internships</a>
+            <a href="#about">About</a>
+            <button class="nav-button" onclick="openDashboard()">
+                Dashboard
+            </button>
+            <button class="login-button" onclick="openLogin()">
+                Login / Register
+            </button>
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="tagline">YOUR CAREER STARTS HERE</span>
+
+            <h1>
+                Discover Your Future.
+                <span>Start Your Journey.</span>
+            </h1>
+
+            <p>
+                Find internships, develop your skills and
+                connect with opportunities that help you
+                build a successful career.
+            </p>
+
+            <a href="#internships" class="main-button">
+                Explore Internships →
+            </a>
+
+        </div>
+
+        <div class="hero-box">
+            <div class="hero-icon">🎓</div>
+            <h2>Build Your Future</h2>
+            <p>Learn. Grow. Achieve.</p>
+
+            <div class="hero-stat">
+                <strong>100+</strong>
+                <span>Learning Opportunities</span>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- STATISTICS SECTION -->
+
+    <section class="statistics">
+
+        <div>
+            <h2>500+</h2>
+            <p>Students</p>
+        </div>
+
+        <div>
+            <h2>100+</h2>
+            <p>Internships</p>
+        </div>
+
+        <div>
+            <h2>50+</h2>
+            <p>Companies</p>
+        </div>
+
+        <div>
+            <h2>20+</h2>
+            <p>Career Fields</p>
+        </div>
+
+    </section>
+
+
+    <!-- INTERNSHIP SECTION -->
+
+    <section class="internship-section" id="internships">
+
+        <div class="section-heading">
+
+            <span class="tagline">EXPLORE OPPORTUNITIES</span>
+
+            <h2>Find Your Perfect Internship</h2>
+
+            <p>
+                Explore opportunities and take your first
+                step towards your dream career.
+            </p>
+
+        </div>
+
+
+        <!-- SEARCH AND FILTER -->
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search internship or company..."
+            >
+
+            <select id="categoryFilter">
+
+                <option value="all">All Categories</option>
+
+                <option value="Web Development">
+                    Web Development
+                </option>
+
+                <option value="Python">
+                    Python
+                </option>
+
+                <option value="UI/UX Design">
+                    UI/UX Design
+                </option>
+
+                <option value="Data Science">
+                    Data Science
+                </option>
+
+                <option value="Artificial Intelligence">
+                    Artificial Intelligence
+                </option>
+
+            </select>
+
+            <button onclick="searchJobs()">Search</button>
+
+        </div>
+
+
+        <!-- INTERNSHIP CARDS -->
+
+        <div class="job-container" id="jobContainer">
+
+        </div>
+
+        <p id="noResults" class="no-results">
+            No internships found. Try another search.
+        </p>
+
+    </section>
+
+
+    <!-- STUDENT DASHBOARD -->
+
+    <section class="dashboard" id="dashboard">
+
+        <div class="section-heading">
+
+            <span class="tagline">STUDENT SPACE</span>
+
+            <h2>My Dashboard</h2>
+
+            <p id="welcomeMessage">
+                Welcome to your student dashboard!
+            </p>
+
+        </div>
+
+        <h3>My Saved Internships</h3>
+
+        <div class="job-container" id="savedJobs">
+
+        </div>
+
+        <p id="emptyMessage">
+            You haven't saved any internships yet.
+        </p>
+
+    </section>
+
+
+    <!-- LOGIN / REGISTER SECTION -->
+
+    <section class="login-section" id="loginSection">
+
+        <div class="login-card">
+
+            <h2>Student Registration</h2>
+
+            <p>
+                Enter your details to create a demo student profile.
+            </p>
+
+            <form id="loginForm">
+
+                <label for="studentName">Full Name</label>
+
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="studentEmail">Email Address</label>
+
+                <input
+                    type="email"
+                    id="studentEmail"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <button type="submit">
+                    Create Student Profile
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about" id="about">
+
+        <span class="tagline">ABOUT US</span>
+
+        <h2>Empowering Students for a Better Future</h2>
+
+        <p>
+            CampusConnect is a student-focused internship
+            discovery platform designed to help students
+            explore career opportunities, improve their
+            skills and prepare for professional life.
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>CampusConnect.</h2>
+
+        <p>
+            Connecting students with opportunities.
+        </p>
+
+        <p class="copyright">
+            © 2026 CampusConnect. Mini Project.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+

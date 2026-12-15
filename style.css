@@ -1,0 +1,500 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f9f7;
+    color: #183c32;
+}
+
+
+/* NAVIGATION */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px #00000008;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #0a9875;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #183c32;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #0a9875;
+}
+
+.nav-button,
+.login-button {
+    padding: 11px 16px;
+    border-radius: 7px;
+    border: 1px solid #0a9875;
+    cursor: pointer;
+    background: white;
+    color: #08775e;
+}
+
+.login-button {
+    background: #087f65;
+    color: white;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 480px;
+    padding: 90px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    background: linear-gradient(120deg, #dff4e9, #f5faf6);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tagline {
+    color: #07856a;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #0a9875;
+}
+
+.hero p {
+    color: #61766d;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.main-button {
+    display: inline-block;
+    background: #087f65;
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.main-button:hover {
+    background: #075c4b;
+}
+
+
+/* HERO CARD */
+
+.hero-box {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    width: 280px;
+    box-shadow: 0 10px 30px #00000012;
+}
+
+.hero-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.hero-box h2 {
+    margin-bottom: 10px;
+}
+
+.hero-box p {
+    margin: 0;
+}
+
+.hero-stat {
+    background: #e4f5ec;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.hero-stat strong {
+    font-size: 30px;
+    color: #087f65;
+}
+
+
+/* STATISTICS */
+
+.statistics {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 40px 8%;
+    background: white;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.statistics h2 {
+    color: #07856a;
+    font-size: 30px;
+}
+
+.statistics p {
+    margin-top: 8px;
+    color: #65776e;
+}
+
+
+/* SECTION HEADING */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: #718078;
+    line-height: 1.6;
+}
+
+
+/* INTERNSHIP SECTION */
+
+.internship-section {
+    padding: 80px 8%;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 45px;
+}
+
+.search-box input,
+.search-box select {
+    padding: 15px;
+    width: 270px;
+    border: 1px solid #d4dfd9;
+    border-radius: 8px;
+    background: white;
+    font-size: 14px;
+}
+
+.search-box button {
+    background: #087f65;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+/* JOB CARDS */
+
+.job-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.job-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px #00000009;
+    border: 1px solid #e5eee8;
+    transition: transform 0.3s;
+}
+
+.job-card:hover {
+    transform: translateY(-6px);
+}
+
+.company-logo {
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+    background: #e0f3e9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.job-card h3 {
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.company-name {
+    color: #07856a;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.job-details {
+    color: #738078;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.job-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.job-actions button {
+    flex: 1;
+    padding: 11px 8px;
+    border-radius: 7px;
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+}
+
+.apply-btn {
+    background: #087f65;
+    color: white;
+}
+
+.save-btn {
+    background: #e3f4ea;
+    color: #087f65;
+}
+
+.save-btn.saved {
+    background: #c7ead7;
+}
+
+.no-results {
+    display: none;
+    text-align: center;
+    color: #718078;
+    padding: 30px;
+}
+
+
+/* DASHBOARD */
+
+.dashboard {
+    display: none;
+    padding: 70px 8%;
+    background: #eaf5ee;
+}
+
+.dashboard h3 {
+    margin-bottom: 25px;
+}
+
+#emptyMessage {
+    color: #718078;
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* LOGIN SECTION */
+
+.login-section {
+    display: none;
+    padding: 70px 20px;
+    background: #eaf5ee;
+}
+
+.login-card {
+    max-width: 430px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+.login-card h2 {
+    margin-bottom: 12px;
+}
+
+.login-card p {
+    color: #718078;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.login-card label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d4dfd9;
+    border-radius: 7px;
+}
+
+.login-card button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    background: #087f65;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+
+/* ABOUT SECTION */
+
+.about {
+    text-align: center;
+    padding: 80px 15%;
+    background: white;
+}
+
+.about h2 {
+    font-size: 30px;
+    margin: 20px 0;
+}
+
+.about p {
+    color: #718078;
+    line-height: 1.9;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #153c31;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h2 {
+    margin-bottom: 12px;
+}
+
+.copyright {
+    margin-top: 25px;
+    color: #b7c9c0;
+    font-size: 13px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .job-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 20px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-box {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .job-container {
+        grid-template-columns: 1fr;
+    }
+
+    .search-box input,
+    .search-box select {
+        width: 100%;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .about {
+        padding: 60px 25px;
+    }
+}
